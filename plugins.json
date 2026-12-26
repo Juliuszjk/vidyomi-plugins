@@ -6,7 +6,17 @@
     "code": 2,
     "lang": "en",
     "kinds": ["MOVIE", "SERIES"],
-    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/latest/download/vidqueen.jar",
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/v1.0.1/vidqueen.jar",
     "sha256": "09dbc1c9a4ad620041c247e53235c3a181435f9012d3ca8a7e55018cd099fc6b"
+  },
+  {
+    "id": "vidgold",
+    "name": "VidGold",
+    "version": "1.0.0",
+    "code": 1,
+    "lang": "en",
+    "kinds": ["MOVIE", "SERIES"],
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidgold-v1.0.0/vidgold.jar",
+    "sha256": "31bb6622cef9f21614520a8e1bad0333bca851a3f17bad0bb82111a98201106f"
   }
 ]
