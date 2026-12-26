@@ -7,6 +7,6 @@
     "lang": "en",
     "kinds": ["MOVIE", "SERIES"],
     "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/latest/download/vidqueen.jar",
-    "sha256": "ca4f49fa578dfbbc84a64641459cdbf61b8b63970dcbc6c4ce929e6977d57f8b"
+    "sha256": "2da9879e535574c23093431384c9ce5c71512bf12c42674a4a4329ee89bde1ec"
   }
 ]
