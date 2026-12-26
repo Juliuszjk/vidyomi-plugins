@@ -2,11 +2,11 @@
   {
     "id": "vidqueen",
     "name": "VidQueen",
-    "version": "1.0.0",
-    "code": 1,
+    "version": "1.0.1",
+    "code": 2,
     "lang": "en",
     "kinds": ["MOVIE", "SERIES"],
     "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/latest/download/vidqueen.jar",
-    "sha256": "2da9879e535574c23093431384c9ce5c71512bf12c42674a4a4329ee89bde1ec"
+    "sha256": "09dbc1c9a4ad620041c247e53235c3a181435f9012d3ca8a7e55018cd099fc6b"
   }
 ]
