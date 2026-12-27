@@ -38,5 +38,15 @@
     "kinds": ["MOVIE", "SERIES"],
     "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidcine-v1.0.0/vidcine.jar",
     "sha256": "5a5f9c32700edaad032e76dad3bd6d55fc552a13d4ccb674042ed96184b53420"
+  },
+  {
+    "id": "aether",
+    "name": "Aether",
+    "version": "1.0.0",
+    "code": 1,
+    "lang": "en",
+    "kinds": ["MOVIE", "SERIES"],
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/aether-v1.0.0/aether.jar",
+    "sha256": "9f841f150cc0c81a9c53ab85acc252a4729df257c3dd9634f23cdc824d58306a"
   }
 ]
