@@ -2,22 +2,22 @@
   {
     "id": "vidqueen",
     "name": "VidQueen",
-    "version": "1.0.2",
-    "code": 3,
+    "version": "1.0.3",
+    "code": 4,
     "lang": "en",
     "kinds": ["MOVIE", "SERIES"],
-    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidqueen-v1.0.2/vidqueen.jar",
-    "sha256": "e338ee61d319af15dbff6951b1bc11477d9761c369f0c1dcee87e86f440b559a"
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidqueen-v1.0.3/vidqueen.jar",
+    "sha256": "d2735f8d3dd44ed15aa76ecaf58baa68e2df7581c2c6b64dda4171299d7a5d47"
   },
   {
     "id": "vidgold",
     "name": "VidGold",
-    "version": "1.0.0",
-    "code": 1,
+    "version": "1.0.1",
+    "code": 2,
     "lang": "en",
     "kinds": ["MOVIE", "SERIES"],
-    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidgold-v1.0.0/vidgold.jar",
-    "sha256": "31bb6622cef9f21614520a8e1bad0333bca851a3f17bad0bb82111a98201106f"
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidgold-v1.0.1/vidgold.jar",
+    "sha256": "89d9f6fe0633916ef341fb7cf20645165aa54a303f63bd2cb38135a51386af15"
   },
   {
     "id": "cinezo",
@@ -32,12 +32,12 @@
   {
     "id": "vidcine",
     "name": "VidCine",
-    "version": "1.0.0",
-    "code": 1,
+    "version": "1.0.1",
+    "code": 2,
     "lang": "en",
     "kinds": ["MOVIE", "SERIES"],
-    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidcine-v1.0.0/vidcine.jar",
-    "sha256": "5a5f9c32700edaad032e76dad3bd6d55fc552a13d4ccb674042ed96184b53420"
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidcine-v1.0.1/vidcine.jar",
+    "sha256": "8af230652be1a552ef86e7346039b3938ab9f2e4770f71f0225f9a72ea3a3f73"
   },
   {
     "id": "aether",
