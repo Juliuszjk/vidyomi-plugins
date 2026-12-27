@@ -18,5 +18,25 @@
     "kinds": ["MOVIE", "SERIES"],
     "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidgold-v1.0.0/vidgold.jar",
     "sha256": "31bb6622cef9f21614520a8e1bad0333bca851a3f17bad0bb82111a98201106f"
+  },
+  {
+    "id": "cinezo",
+    "name": "Cinezo",
+    "version": "1.0.0",
+    "code": 1,
+    "lang": "en",
+    "kinds": ["MOVIE", "SERIES"],
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/cinezo-v1.0.0/cinezo.jar",
+    "sha256": "4225b668d8f96ca6394a3043509cab005f67ad5280fd5cdcd148ec3b92c0e4fd"
+  },
+  {
+    "id": "vidcine",
+    "name": "VidCine",
+    "version": "1.0.0",
+    "code": 1,
+    "lang": "en",
+    "kinds": ["MOVIE", "SERIES"],
+    "jar": "https://github.com/Juliuszjk/vidyomi-plugins/releases/download/vidcine-v1.0.0/vidcine.jar",
+    "sha256": "5a5f9c32700edaad032e76dad3bd6d55fc552a13d4ccb674042ed96184b53420"
   }
 ]
